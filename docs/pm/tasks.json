@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-18",
+  "updatedAt": "2026-12-16",
   "sourceRepo": "ewanqian/VIRTURA-Website",
   "issueTracker": {
     "enabled": false,
@@ -217,6 +217,13 @@
       "humanSignoff": true,
       "evidenceLinks": [],
       "prUrl": null,
+      "cmsProjection": {
+        "id": "CMS-01",
+        "status": "IN_REVIEW",
+        "scope": "Studio cases and media references only. R05 rights and identity gates remain pending.",
+        "evidence": "docs/pm/evidence/r05/cases.md",
+        "updatedAt": "2026-12-16"
+      },
       "completedAt": null,
       "blocker": null
     },

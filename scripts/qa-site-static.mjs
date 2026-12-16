@@ -3,6 +3,7 @@
 // This verifies source consistency, not public Cloudflare deployment or rendered UX.
 import fs from 'node:fs';
 import path from 'node:path';
+import {checkCases} from './check-cases.mjs';
 
 const root = process.cwd();
 let errors = 0, warnings = 0;
@@ -23,6 +24,7 @@ if(errors) process.exit(1);
 
 check(text('CNAME').trim()==='virtura.space','canonical CNAME remains virtura.space');
 
+check(checkCases(root) > 0, 'bilingual project output, media and previous/next links match data/cases.json');
 const home=text('index.html');
 for(const id of ['top','universes','capabilities','work','delivery','workflow','studio','people','project-inquiry']){
   check(home.includes('id="'+id+'"'),'preserve homepage anchor #'+id);
