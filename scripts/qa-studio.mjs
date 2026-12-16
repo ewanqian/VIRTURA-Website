@@ -50,11 +50,14 @@ try{
      console.log(width,lang,where,results);assert(results[0]<=results[1]+1);assert.deepEqual(results.slice(2),[0,false,0]);
     };
     await verify(mode);
+    const bg=await page.locator('body').evaluate(el=>getComputedStyle(el).backgroundColor);
+    assert.equal(bg,({a:'rgb(11, 11, 11)',b:'rgb(246, 243, 235)',c:'rgb(233, 239, 246)',d:'rgb(252, 252, 250)'})[mode]);
     await page.screenshot({path:'qa/'+lang+'-'+width+'-'+mode+'.png',fullPage:true});
     if(mode==='a'){
      await page.locator('#nextA').click();await page.locator('[data-part="1"][aria-pressed=true]').waitFor();
      await page.locator('#prevA').click();await page.locator('.photoA').click();await page.locator('dialog[open] #next').click();await page.keyboard.press('Escape');await page.locator('.storyA a').click();await page.locator('.detail').waitFor();await page.goBack();await page.locator('.screenA').waitFor();
     }else if(mode==='b'){
+     await page.locator('#indexB [data-name="sihui"]').click();
      await page.locator('[data-piece="drop-flow"]').click();await page.locator('.crossB [data-name="hao"]').click();await page.locator('[data-piece="drop-flow"][aria-pressed=true]').waitFor();await verify('cross-link');
      await page.locator('#indexB [data-name="lin"]').click();await page.locator('.typeB').waitFor();await verify('profile');
     }else if(mode==='c'){

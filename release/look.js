@@ -42,9 +42,9 @@ function threeWorks(rows){
  return `<section class="next03">${titleRow(t('继续看作品','More works'),link('work',t('全部 11 项','All 11 entries')+' ↗'))}<div class="moreGrid">${rows.map(([id,n],j)=>toProject(id,`<figure>${ph(id,n)}</figure><div class="below"><span>${itemTitle(id)}</span><i>↗</i></div><small>${typeOf(fromWork(id))}　/　${cat(fromWork(id))}</small>`)).join('')}</div></section>`
 }
 const film=[
- {photo:4,name:['杭州双年展','Hangzhou Biennale'],sub:['开幕演出与展览','Opening performance and exhibition'],zh:'舞者在黑场里展开双臂。身体的轮廓和四周的白色颗粒，给画面标出了尺度。',en:'A dancer extends their arms against a dark field. White particles trace the space around the body and give the image its scale.'},
  {photo:2,name:['UFO Terminal 创作营','UFO Terminal Creation Camp'],sub:['环幕与舞台','Panorama and stage'],zh:'站在环幕中央，屏幕的上沿也进入视野。影像需要绕过观众，接上身后的那段风景。',en:'From the middle of the room you can see the top edge of the screen. The landscape has to meet itself behind the audience.'},
- {photo:0,name:['UFO Terminal × PRE','UFO Terminal × PRE'],sub:['Roooooo 现场','Roooooo live'],zh:'红色的线条穿过舞台。换到观众的位置，表演者和屏幕之间的距离也成了构图的一部分。',en:'Red lines cross the stage. From the floor, the space between the performer and the screen becomes part of the composition.'}
+ {photo:0,name:['UFO Terminal × PRE','UFO Terminal × PRE'],sub:['Rooooooom719 现场','Rooooooom719 live'],zh:'红色的线条穿过舞台。换到观众的位置，表演者和屏幕之间的距离也成了构图的一部分。',en:'Red lines cross the stage. From the floor, the space between the performer and the screen becomes part of the composition.'},
+ {photo:1,name:['杭州双年展','Hangzhou Biennale'],sub:['开幕演出与展览','Opening performance and exhibition'],zh:'舞者俯身，手掌贴地。身后的白色颗粒从肩膀附近散开，屏幕的边界消失在黑场里。',en:'The dancer leans down, one hand on the floor. White particles fan out behind the shoulders. The edge of the screen dissolves into black.'}
 ];
 function A(){
  const k=state03.part,q=film[k],p=fromWork('drop-flow');
@@ -52,7 +52,7 @@ function A(){
  <div class="copyA">
  <div class="ey03"><b></b>${t('作品特写','FEATURE')}　/　2025</div>
  <h1>Drop<br><span class="breakA" style="color:inherit">Flow</span><span>.</span></h1>
- <div class="storyA"><h2>${t('滴流','滴流　/　Drop Flow')}</h2><p>${t('同一件作品，从杭州的舞者身边，走到包围观众的环幕。','One work, seen beside a dancer in Hangzhou and inside a screen that surrounds the audience.')}</p>
+ <div class="storyA"><h2>${t('滴流','滴流　/　Drop Flow')}</h2><p>${t('杭州的舞者、环幕下的观众、舞台上的表演者。《滴流》在三个现场有了三种尺度。','One work, seen beside a dancer in Hangzhou and inside a screen that surrounds the audience.')}</p>
  ${readMore('drop-flow',t('查看完整作品','View the work'))}</div></div>
  <div class="filmA"><button class="photoA" data-film="${k}" aria-label="${t('放大现场图','Enlarge')}">${ph('drop-flow',q.photo,true)}</button>
  <div class="filmline"><div><span>${pad(k+1)} / 03</span><h3>${q.name[+en]}</h3></div><div class="stepA"><button id="prevA" aria-label="${t('上一张','Previous')}">←</button><button id="nextA" aria-label="${t('下一张','Next')}">→</button></div></div>
@@ -65,7 +65,7 @@ function A(){
  setHandlers('part',v=>step(+v,'[data-part="'+v+'"]'));
  openPhotos('film',film.map(z=>({...ref('drop-flow',z.photo),caption:z.name[0],en:z.name[1]})))
 }
-const byArt={timer:0,'drop-flow':6,'observation-and-symbiosis':1,titan:0,'control-uptime-protocol':0,'desire-machining-center':0};
+const byArt={timer:0,'drop-flow':0,'observation-and-symbiosis':1,titan:0,'control-uptime-protocol':0,'desire-machining-center':0};
 const orderB=['sihui','ewan','hao','xuan-shen','murphy','xiaoyao','minxuan','cui','xxhyz','yitong','cory','lin'];
 function B(){
  const k=state03.who,p=fromName(k),id=p.workIds.includes(state03.piece)?state03.piece:p.workIds[0],w=fromWork(id);
@@ -136,9 +136,9 @@ function C(){
  openPhotos('large',shots.map(([n,c,e])=>({...ref(id,n),caption:c,en:e})))
 }
 const plates=[
- ['timer',0,'live'],['natgeo-crystal',7,'detail'],['drop-flow',5,'live'],['observation-and-symbiosis',1,'detail'],
+ ['timer',0,'live'],['natgeo-crystal',7,'detail'],['drop-flow',0,'live'],['observation-and-symbiosis',1,'detail'],
  ['ai-gala',5,'study'],['system-ersha',0,'study'],['titan',2,'live'],['circular-matrix-screen',0,'live'],
- ['ufo-circular-series',4,'study'],['drop-flow',6,'live'],['control-uptime-protocol',0,'detail'],['natgeo-crystal',3,'detail'],
+ ['ufo-circular-series',4,'study'],['ai-gala',1,'live'],['control-uptime-protocol',0,'detail'],['natgeo-crystal',3,'detail'],
  ['desire-machining-center',0,'detail'],['ufo-circular-series',0,'live'],['ai-gala',2,'study'],['circular-matrix-screen',8,'live'],
  ['titan',0,'live'],['system-ersha',6,'study'],['drop-flow',1,'live'],['natgeo-crystal',4,'detail'],
  ['circular-matrix-screen',4,'detail'],['drop-flow',2,'live'],['titan',4,'live'],['system-ersha',7,'study']
