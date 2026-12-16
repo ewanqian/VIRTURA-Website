@@ -9,3 +9,7 @@ The data snapshot can be regenerated with the private CMS export. Check six matc
 Before production, verify the candidate on both languages at 375, 768 and 1440 pixels, page back links, URL redirects, image aspect ratios, mailbox delivery and the login destination. Check team editorial sign-off. Prior QA or CI on the preserved homepage is not preview evidence. No production confirmation is implied here.
 
 Rollback on the hosting mirror restores the previous Pages deployment or reverts the single release commit and the output directory to ./maintenance. Do not reset the source branches or migrate DNS.
+
+## Preview only · release hold
+
+The owner reviewed the preview on December 16 and requested that production remain on maintenance until registration is ready. This PR is a draft. Merging would change the shared output. Do not merge before the registration and website checks pass together. The original release preview at https://8d83d9ee.virtura-website.pages.dev/ was inspected in Chinese, including team, VJ information, application draft, register state and project links. TITAN and its credits were also checked in English. The new workflow tests the actual release directory, separately from the old homepage checks.
