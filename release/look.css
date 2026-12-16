@@ -135,7 +135,7 @@ html[data-edition=d]{--body03:#fcfcfa!important;--ink:#11120e!important;--quiet:
 /* D. Plates keep the source ratio even at narrow widths. */
 .mastD,.filterD,.filterD>div,.platesD figcaption{display:flex;align-items:center;justify-content:space-between;gap:24px}
 .mastD{padding:2.5vw 0;align-items:flex-end}
-.mastD h1{font:600 clamp(104px,14.1vw,278px)/.9 Arial,sans-serif;letter-spacing:-.094em;margin-left:-.045em}
+.mastD h1{font:600 clamp(104px,14.1vw,278px)/.9 Arial,sans-serif;letter-spacing:-.052em;margin-left:-.045em}
 .mastD>div{min-width:200px;max-width:20vw}
 .mastD h2{font-size:clamp(23px,2.2vw,42px);letter-spacing:-.048em}
 .mastD span{font:12px/1.55 monospace;color:var(--quiet)}
@@ -155,6 +155,8 @@ html[data-edition=d]{--body03:#fcfcfa!important;--ink:#11120e!important;--quiet:
 html[data-edition]:not([data-edition=""])>body{background:var(--body03);color:var(--ink)}
 #edbar a:not([aria-current]):hover{color:#111}
 .edition03 .frames button span{overflow-wrap:anywhere}
+
+.edition03 .mastD h1{white-space:nowrap;overflow-wrap:normal}.edition03 .captB .goto{text-align:left}
 
 @media(max-width:1120px){
  .sig03 em{display:none}.bar nav:not(.nav){gap:20px}

@@ -52,7 +52,7 @@ function A(){
  <div class="copyA">
  <div class="ey03"><b></b>${t('作品特写','FEATURE')}　/　2025</div>
  <h1>Drop<br><span class="breakA" style="color:inherit">Flow</span><span>.</span></h1>
- <div class="storyA"><h2>${t('滴流','滴流　/　Drop Flow')}</h2><p>${t('杭州的舞者、环幕下的观众、舞台上的表演者。《滴流》在三个现场有了三种尺度。','One work, seen beside a dancer in Hangzhou and inside a screen that surrounds the audience.')}</p>
+ <div class="storyA"><h2>${t('滴流','滴流　/　Drop Flow')}</h2><p>${t('在杭州，影像沿着舞者的身体展开。到了环幕现场，观众也站进了画面。','One work, seen beside a dancer in Hangzhou and inside a screen that surrounds the audience.')}</p>
  ${readMore('drop-flow',t('查看完整作品','View the work'))}</div></div>
  <div class="filmA"><button class="photoA" data-film="${k}" aria-label="${t('放大现场图','Enlarge')}">${ph('drop-flow',q.photo,true)}</button>
  <div class="filmline"><div><span>${pad(k+1)} / 03</span><h3>${q.name[+en]}</h3></div><div class="stepA"><button id="prevA" aria-label="${t('上一张','Previous')}">←</button><button id="nextA" aria-label="${t('下一张','Next')}">→</button></div></div>
@@ -86,7 +86,7 @@ function B(){
 }
 
 const proofs=[
- ['system-ersha',['建筑采集','Spatial capture'],['一栋建筑，怎样从外面看到里面？','How do you look through a building?'],[
+ ['system-ersha',['建筑采集','Spatial capture'],['墙后面还有几层空间？','How do you look through a building?'],[
  [0,'多层剖面','Floor sections','抽掉外墙，楼板、柱子和走道留在同一张图里。','With the outer walls removed, slabs, columns and corridors share a single image.'],
  [3,'立面采集','Elevation','从建筑表面的开口和转角，辨认不同楼层的位置。','Openings and corners on the facade locate the different floors.'],
  [4,'竖向空间','Vertical spaces','换到竖向视角，沿层高观察空间的连接。','A vertical view follows the connections between floors.'],

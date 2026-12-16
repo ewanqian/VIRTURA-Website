@@ -9,3 +9,5 @@ This draft uses the existing public image tree from website PR #21, commit bd7d5
 - R02 is available from the proof bar or #top.
 
 Run the existing read-only Studio acceptance workflow to check both languages and save browser evidence for 375, 768, and 1440 px. Local DOM tests exercised 196 states per build across the two languages in the static and offline versions. Live verification is separate. No DNS or production settings change. Discard the preview branch to retire the comparison. Do not merge this design study into production.
+
+2026-12-16 review on db1169b. [Cross-device check](https://github.com/ewanqian/VIRTURA-Website/actions/runs/49841184910) passed with 4 homepages and 21 shared page states in Chinese and English at 375, 768 and 1440 px. Visually checked all four Cloudflare views. The final typography pass opens the spacing of the archive masthead. Check the current PR run for the latest revision.
