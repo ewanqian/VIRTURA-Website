@@ -1,0 +1,192 @@
+{
+  "schema": "studio.cases.v1",
+  "order": [
+    "ai-gala",
+    "natgeo-crystal",
+    "timer-drop-flow",
+    "titan",
+    "west-bund-xuanxin",
+    "system-ersha",
+    "circular-matrix"
+  ],
+  "cases": {
+    "ai-gala": {
+      "links": [
+        "china-ai-gala-2026"
+      ],
+      "file": "work/ai-gala.html",
+      "zh": "中国·AI盛典开场秀影像",
+      "en": "China AI Gala — Opening Show Visuals",
+      "summary": "为 2026 中国·AI盛典开场秀制作大型舞台影像内容。项目以盒体屏幕为核心，围绕主观看位建立透视、结构映射与内容安全区，并将三维场景、机器人形象和 AI 影像整合到统一的播放系统中。",
+      "summaryEn": "Large-format stage content for the 2026 China AI Gala opening show. Built around a box-shaped LED set, the project aligned perspective, mapped geometry and safe zones to the primary audience view, then integrated 3D environments, a robotic figure and AI-generated imagery into one playback system.",
+      "cardZh": "",
+      "cardEn": "",
+      "sub": "China AI Gala",
+      "heroSub": "",
+      "cover": "VIRTURA_WEBSITE_ASSETS/01_AI_GALA/hero-robot-cube.jpg",
+      "hero": "VIRTURA_WEBSITE_ASSETS/01_AI_GALA/hero-robot-cube.jpg",
+      "images": [
+        "VIRTURA_WEBSITE_ASSETS/01_AI_GALA/hero-robot-cube.jpg",
+        "VIRTURA_WEBSITE_ASSETS/01_AI_GALA/detail_04_final-stage.jpg",
+        "VIRTURA_WEBSITE_ASSETS/01_AI_GALA/detail_01_mapping.jpg",
+        "VIRTURA_WEBSITE_ASSETS/01_AI_GALA/detail_02_ai-figure.jpg",
+        "VIRTURA_WEBSITE_ASSETS/01_AI_GALA/detail_05_robot-light.webp",
+        "VIRTURA_WEBSITE_ASSETS/01_AI_GALA/detail_03_spatial-water.jpg"
+      ]
+    },
+    "natgeo-crystal": {
+      "links": [
+        "natgeo-crystal-2026"
+      ],
+      "file": "work/natgeo-crystal.html",
+      "zh": "矿晶空间影像",
+      "en": "National Geographic — Crystal Landscape",
+      "summary": "为酒店大堂与商业空间开发矿物与晶体主题的常设影像内容。主屏、立柱屏和侧屏采用不同画幅，内容以模块化结构统一材质、运动和节奏，支持长时间循环播放及后续版本更新。",
+      "summaryEn": "A permanent moving-image system based on minerals and crystal formations, developed for hospitality and commercial interiors. Horizontal, vertical and side displays use different formats, while a modular content structure keeps material, motion and pacing coherent across long-running loops and future updates.",
+      "cardZh": "中国国家地理·矿晶空间影像",
+      "cardEn": "",
+      "sub": "Crystal Landscape",
+      "heroSub": "",
+      "cover": "VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/hero-crystal.jpg",
+      "hero": "VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/space-lobby.jpg",
+      "images": [
+        "VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/space-lobby.jpg",
+        "VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/space-preview.gif",
+        "VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/crystal-landscape-pink.webp",
+        "VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/hero-crystal.jpg",
+        "VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/quartz-white.jpg",
+        "VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/quartz-amber.jpg",
+        "VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/mineral-scan-color.webp",
+        "VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/crystal-flow-pink.webp",
+        "VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/amethyst-mosaic.webp",
+        "VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/crystal-data-glitch.webp"
+      ]
+    },
+    "timer-drop-flow": {
+      "links": [
+        "timer",
+        "drop-flow"
+      ],
+      "file": "work/ufo-circular-series.html",
+      "zh": "控时者 / 滴流",
+      "en": "TIMER / DROP FLOW — Circular Screen Series",
+      "summary": "《控时者 / TIMER》与《滴流 / DROP FLOW》组成持续演化的环幕音画系列。作品围绕 15K 全景画布、音乐结构与现场观看关系展开，每次演出在同一套实时视觉系统中重新编排内容、节奏和现场控制。",
+      "summaryEn": "TIMER and DROP FLOW form an evolving panoramic audiovisual series. Developed for a 15K circular canvas, each performance reworks content, pacing and live control within the same maintained realtime visual system, responding to the music and the audience’s position in the space.",
+      "cardZh": "",
+      "cardEn": "TIMER / DROP FLOW",
+      "sub": "TIMER / DROP FLOW",
+      "heroSub": "",
+      "cover": "VIRTURA_WEBSITE_ASSETS/03_UFO_CIRCULAR_SERIES/dropflow_03_live.webp",
+      "hero": "VIRTURA_WEBSITE_ASSETS/03_UFO_CIRCULAR_SERIES/dropflow_03_live.webp",
+      "images": [
+        "VIRTURA_WEBSITE_ASSETS/03_UFO_CIRCULAR_SERIES/dropflow_03_live.webp",
+        "VIRTURA_WEBSITE_ASSETS/03_UFO_CIRCULAR_SERIES/detail_01_timer.jpg",
+        "VIRTURA_WEBSITE_ASSETS/03_UFO_CIRCULAR_SERIES/dropflow_01_system.jpg",
+        "VIRTURA_WEBSITE_ASSETS/03_UFO_CIRCULAR_SERIES/dropflow_08_garden.webp",
+        "VIRTURA_WEBSITE_ASSETS/03_UFO_CIRCULAR_SERIES/dropflow_07_title.webp",
+        "VIRTURA_WEBSITE_ASSETS/03_UFO_CIRCULAR_SERIES/dropflow_04_structure.webp"
+      ]
+    },
+    "titan": {
+      "links": [
+        "kashiwa-titan-2025"
+      ],
+      "file": "work/titan.html",
+      "zh": "TITAN 现场视觉系统",
+      "en": "Mechanical Photosynthesis: TITAN",
+      "summary": "围绕音乐结构构建实时视觉系统，将舞台预演、音频分析、画面调度和现场控制连接为一套可运行的演出工作流。视觉参数随声音密度和段落变化，同时保留手动控制与稳定播放路径。",
+      "summaryEn": "A realtime visual system shaped around the music, connecting stage previsualisation, audio analysis, visual sequencing and live control in one show workflow. Visual parameters respond to density and structure in the sound, with manual control and a stable playback path retained throughout the performance.",
+      "cardZh": "",
+      "cardEn": "",
+      "sub": "Mechanical Photosynthesis",
+      "heroSub": "",
+      "cover": "VIRTURA_WEBSITE_ASSETS/04_TITAN/hero.webp",
+      "hero": "VIRTURA_WEBSITE_ASSETS/04_TITAN/hero.webp",
+      "images": [
+        "VIRTURA_WEBSITE_ASSETS/04_TITAN/hero.webp",
+        "VIRTURA_WEBSITE_ASSETS/04_TITAN/detail_01_particles.jpg",
+        "VIRTURA_WEBSITE_ASSETS/04_TITAN/detail_02_live.jpeg",
+        "VIRTURA_WEBSITE_ASSETS/04_TITAN/detail_03_stage.jpg",
+        "VIRTURA_WEBSITE_ASSETS/04_TITAN/process.webp"
+      ]
+    },
+    "west-bund-xuanxin": {
+      "links": [
+        "westbund-ambient-visual-2025"
+      ],
+      "file": "work/west-bund-xuanxin.html",
+      "zh": "西岸旋心",
+      "en": "West Bund Xuanxin — >>round-a-clock",
+      "summary": "VIRTURA 为 >>round-a-clock 提供媒体系统与活动视觉制作支持，包括部分内容接入、播放测试，以及媒体视觉内容的版式与图像制作。LED 屏幕硬件及显示系统不属于 VIRTURA 的职责。本页仅记录团队实际参与的部分；展览策划与艺术家作品归对应团队及创作者。",
+      "summaryEn": "VIRTURA supported the media workflow and event-visual production for >>round-a-clock, including selected content ingest, playback testing, layout and image work. LED hardware and the display system were outside VIRTURA's scope. This page documents only the team's contribution; exhibition curation and participating works remain credited to their respective teams and artists.",
+      "cardZh": "",
+      "cardEn": "",
+      "sub": ">>round-a-clock",
+      "heroSub": ">>round-a-clock",
+      "cover": "VIRTURA_WEBSITE_ASSETS/05_WEST_BUND_XUANXIN/hero.jpg",
+      "hero": "VIRTURA_WEBSITE_ASSETS/05_WEST_BUND_XUANXIN/hero.jpg",
+      "images": [
+        "VIRTURA_WEBSITE_ASSETS/05_WEST_BUND_XUANXIN/hero.jpg",
+        "VIRTURA_WEBSITE_ASSETS/05_WEST_BUND_XUANXIN/xuanxin_02.webp",
+        "VIRTURA_WEBSITE_ASSETS/05_WEST_BUND_XUANXIN/xuanxin_03.webp",
+        "VIRTURA_WEBSITE_ASSETS/05_WEST_BUND_XUANXIN/xuanxin_04.webp",
+        "VIRTURA_WEBSITE_ASSETS/05_WEST_BUND_XUANXIN/xuanxin_05.webp",
+        "VIRTURA_WEBSITE_ASSETS/05_WEST_BUND_XUANXIN/xuanxin_06.webp",
+        "VIRTURA_WEBSITE_ASSETS/05_WEST_BUND_XUANXIN/xuanxin_07.webp",
+        "VIRTURA_WEBSITE_ASSETS/05_WEST_BUND_XUANXIN/xuanxin_08.webp"
+      ]
+    },
+    "system-ersha": {
+      "links": [
+        "system-ersha-2026"
+      ],
+      "file": "work/system-ersha.html",
+      "zh": "SYSTEM × ERSHA 建筑空间扫描",
+      "en": "SYSTEM × ERSHA — Spatial Capture",
+      "summary": "通过空间扫描与点云影像记录建筑的多层结构、立面和内部关系。采集数据经过清理、分层与三维重组，形成可用于空间观察、影像制作、数字预演及后续更新的模型。",
+      "summaryEn": "A spatial capture project documenting the building’s layered structure, façade and interiors through scanning and point-cloud imagery. The data was cleaned, separated and reconstructed into a working model for spatial study, moving-image production, digital previsualisation and later updates.",
+      "cardZh": "",
+      "cardEn": "",
+      "sub": "Spatial Capture",
+      "heroSub": "",
+      "cover": "VIRTURA_WEBSITE_ASSETS/06_SYSTEM_ERSHA/hero.webp",
+      "hero": "VIRTURA_WEBSITE_ASSETS/06_SYSTEM_ERSHA/hero.webp",
+      "images": [
+        "VIRTURA_WEBSITE_ASSETS/06_SYSTEM_ERSHA/hero.webp",
+        "VIRTURA_WEBSITE_ASSETS/06_SYSTEM_ERSHA/detail_02_panorama.webp",
+        "VIRTURA_WEBSITE_ASSETS/06_SYSTEM_ERSHA/detail_01_xray.webp",
+        "VIRTURA_WEBSITE_ASSETS/06_SYSTEM_ERSHA/detail_04_facade.webp",
+        "VIRTURA_WEBSITE_ASSETS/06_SYSTEM_ERSHA/detail_06_vertical.webp",
+        "VIRTURA_WEBSITE_ASSETS/06_SYSTEM_ERSHA/detail_07_side.webp",
+        "VIRTURA_WEBSITE_ASSETS/06_SYSTEM_ERSHA/detail_03_structure.webp",
+        "VIRTURA_WEBSITE_ASSETS/06_SYSTEM_ERSHA/process_blender.webp"
+      ]
+    },
+    "circular-matrix": {
+      "links": [],
+      "file": "work/circular-matrix-screen.html",
+      "zh": "环形矩阵屏幕视觉内容实践",
+      "en": "CONTROL CLUB / MISSING SIGNALS",
+      "summary": "CONTROL CLUB / MISSING SIGNALS 是围绕环形矩阵屏幕空间持续发展的场域化视听作品系列。两件作品分别从数字世界构建与信号断裂出发，结合实时三维、多屏编排、声音、互动和观众动线组织空间中的观看。",
+      "summaryEn": "CONTROL CLUB and MISSING SIGNALS form an evolving series of site-specific audiovisual works for a circular matrix-screen venue. One builds a realtime digital world; the other turns signal loss into a multi-screen language. Both are composed around screen geometry, sound, interaction and audience movement.",
+      "cardZh": "",
+      "cardEn": "Circular Matrix Screen — Visual Content Practice",
+      "sub": "Circular Matrix Screen",
+      "heroSub": "",
+      "cover": "VIRTURA_WEBSITE_ASSETS/09_CIRCULAR_MATRIX_SCREEN/control_03_thumbnail.webp",
+      "hero": "VIRTURA_WEBSITE_ASSETS/09_CIRCULAR_MATRIX_SCREEN/control_live_cover.webp",
+      "images": [
+        "VIRTURA_WEBSITE_ASSETS/09_CIRCULAR_MATRIX_SCREEN/control_live_cover.webp",
+        "VIRTURA_WEBSITE_ASSETS/09_CIRCULAR_MATRIX_SCREEN/control_01.webp",
+        "VIRTURA_WEBSITE_ASSETS/09_CIRCULAR_MATRIX_SCREEN/control_02.webp",
+        "VIRTURA_WEBSITE_ASSETS/09_CIRCULAR_MATRIX_SCREEN/control_04_detail.png",
+        "VIRTURA_WEBSITE_ASSETS/09_CIRCULAR_MATRIX_SCREEN/missing_02.webp",
+        "VIRTURA_WEBSITE_ASSETS/09_CIRCULAR_MATRIX_SCREEN/missing_03.webp",
+        "VIRTURA_WEBSITE_ASSETS/09_CIRCULAR_MATRIX_SCREEN/missing_04.webp",
+        "VIRTURA_WEBSITE_ASSETS/09_CIRCULAR_MATRIX_SCREEN/missing_05.webp",
+        "VIRTURA_WEBSITE_ASSETS/09_CIRCULAR_MATRIX_SCREEN/missing_01.webp",
+        "VIRTURA_WEBSITE_ASSETS/09_CIRCULAR_MATRIX_SCREEN/control_03_thumbnail.webp"
+      ]
+    }
+  }
+}
