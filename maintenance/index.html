@@ -1,10 +1,21 @@
 <!doctype html>
-<html lang="zh-CN" data-lang="zh" data-maintenance="2026-11-18">
+<html lang="zh-CN" data-lang="zh" data-maintenance="2026-12-28">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="VIRTURA 网站正在维护升级。重新开放时间将另行公布。">
-  <title>网站维护中 — VIRTURA</title>
+  <meta name="description" content="VIRTURA 跨学科艺术团队，现场音画、空间影像与互动装置。作品与合作联系。">
+  <title>VIRTURA Collective — 作品与合作</title>
+  <script>
+    (() => {
+      const query = new URLSearchParams(location.search).get('lang');
+      let saved;
+      try { saved = localStorage.getItem('virtura-language'); } catch (_) {}
+      const preferred = [query, saved].find(v => v === 'zh' || v === 'en');
+      const lang = preferred || (/^zh\b/i.test(navigator.language) ? 'zh' : 'en');
+      document.documentElement.dataset.lang = lang;
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    })();
+  </script>
   <style>
     :root { color-scheme: dark; --bg: #0b0b0b; --fg: #f3f3ef; --muted: #a3a39d; --line: #30302e; --gutter: clamp(24px, 5vw, 72px); }
     * { box-sizing: border-box; }
@@ -19,13 +30,49 @@
     .languages button[aria-pressed="true"] { color: var(--fg); }
     .languages button:focus-visible { outline: 1px solid var(--fg); outline-offset: 3px; }
     .languages span { color: #565653; }
-    main { width: 100%; max-width: 1240px; margin: auto; padding: 64px var(--gutter) 88px; }
-    .eyebrow { margin: 0 0 28px; color: var(--muted); font-size: 11px; letter-spacing: .12em; }
-    h1 { margin: 0; max-width: 15ch; font-size: clamp(38px, 6.2vw, 80px); font-weight: 400; line-height: 1.18; letter-spacing: -.045em; text-wrap: balance; }
-    .message { margin: 32px 0 0; max-width: 37em; color: #bdbdb7; font-size: clamp(15px, 1.5vw, 18px); line-height: 1.9; }
-    footer { display: flex; justify-content: space-between; gap: 24px; border-top: 1px solid var(--line); color: var(--muted); font-size: 11px; letter-spacing: .04em; }
-    @media (max-width: 520px) { header, footer { padding-block: 20px; } main { padding-block: 56px 80px; } .eyebrow { margin-bottom: 22px; } .message { margin-top: 26px; max-width: 25em; } footer { flex-wrap: wrap; gap: 6px 20px; } }
+    main { margin: auto; width: 100%; padding: clamp(46px,8vh,104px) var(--gutter); }
+    h1,h2,p,dl,dd { margin: 0; font-weight: 400; }
+    h1 { font-size: clamp(44px,7vw,106px); line-height: 1.04; letter-spacing: -.055em; margin-bottom: .4em; }
+    .intro { max-width: 31em; font-size: clamp(18px,1.9vw,26px); line-height: 1.56; text-wrap: pretty; }
+    html[data-lang="zh"] .intro { max-width: 23em; text-wrap: balance; }
+    h2 { text-wrap: balance; }
+    .columns { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gutter); margin-top: clamp(48px,8vh,92px); }
+    section,details { border-top: 1px solid var(--line); padding-top: 18px; }
+    h2,summary { color: var(--muted); font-size: 13px; letter-spacing: .03em; }
+    h2 { margin-bottom: 12px; }
+    .links { display: flex; gap: 4px 32px; flex-wrap: wrap; }
+    a { font-size: clamp(20px,2vw,28px); color: inherit; text-decoration: none; line-height: 1.2; padding-block: 12px; letter-spacing: -.025em; display: inline-block; }
+    a::after { content: ' ↗' / ''; font-size: .75em; vertical-align: top; }
+    a:hover { text-decoration: underline; text-underline-offset: .2em; }
+    a:focus-visible, summary:focus-visible { outline: 1px solid currentColor; outline-offset: 4px; }
+    .note,dd { margin-top: 4px; max-width: 33em; font-size: 15px; color: #bdbdb7; line-height: 1.65; text-wrap: pretty; }
+    details { padding-top: 0; margin-top: 44px; }
+    summary { display: flex; justify-content: space-between; align-items: center; padding-block: 12px; list-style: none; cursor: pointer; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: '+' / ''; font-size: 20px; }
+    details[open] summary::after { content: '−' / ''; }
+    dl { display: grid; grid-template-columns: repeat(3,1fr); gap: 22px var(--gutter); padding-top: 12px; }
+    dt { font-size: 19px; }
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+    @media (max-width: 880px) { dl { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 680px) {
+      header,footer { padding-block: 14px; }
+      main { padding-block: 38px; }
+      .columns { grid-template-columns: 1fr; gap: 28px; margin-top: 38px; }
+      .links { gap: 0 22px; }
+      h2 { margin-bottom: 3px; }
+      details { margin-top: 30px; }
+      section { padding-top: 12px; }
+    }
+    @media (max-width: 480px) { dl { grid-template-columns: 1fr; } h1 { font-size: clamp(32px,9.6vw,44px); } }
   </style>
+  <noscript>
+    <style>
+      .languages, .lang-en[href] { display: none; }
+      html[data-lang="zh"] span.lang-en { display: block; }
+      .lang-en { margin-top: .25em; }
+    </style>
+  </noscript>
 </head>
 <body>
   <header>
@@ -35,11 +82,37 @@
     </div>
   </header>
   <main>
-    <p class="eyebrow">VIRTURA · WEBSITE</p>
-    <h1><span class="lang-zh">网站维护中。</span><span class="lang-en">Under maintenance.</span></h1>
-    <p class="message"><span class="lang-zh">本轮更新预计持续约一个月，重新开放时间将另行公布。</span><span class="lang-en">This update is expected to take about one month. We will announce the reopening date separately.</span></p>
+    <h1 lang="en">VIRTURA Collective</h1>
+    <p class="intro"><span class="lang-zh" lang="zh-CN">我们与艺术家、音乐人和策展人合作，创作现场音画、空间影像与互动装置。</span><span class="lang-en" lang="en">We work with artists, musicians and curators on live audiovisual performances, spatial media and interactive installations.</span></p>
+    <div class="columns">
+      <section id="project-inquiry">
+        <h2><span class="lang-zh" lang="zh-CN">演出邀请与项目委托 · 联系钱誉文</span><span class="lang-en" lang="en">Bookings and commissions · Ewan Qian</span></h2>
+        <a class="lang-zh" href="mailto:qianewan@gmail.com?subject=VIRTURA%20%C2%B7%20%E9%A1%B9%E7%9B%AE%E5%90%88%E4%BD%9C">qianewan@gmail.com</a>
+        <a class="lang-en" href="mailto:qianewan@gmail.com?subject=VIRTURA%20%C2%B7%20Project%20enquiry">qianewan@gmail.com</a>
+        <p class="note"><span class="lang-zh" lang="zh-CN">来信请简述项目构想、日期与场地，亦可附上平面图或屏幕尺寸。</span><span class="lang-en" lang="en">Tell us about your project, dates and venue. A floor plan or screen dimensions are welcome.</span></p>
+      </section>
+      <section id="work">
+        <h2><span class="lang-zh" lang="zh-CN">团队作品 · 钱誉文个人档案</span><span class="lang-en" lang="en">Collective works · Ewan Qian’s archive</span></h2>
+        <div class="links">
+          <a href="https://ewanqian.site/works/timer.html"><span class="lang-zh" lang="zh-CN">控时者</span><span class="lang-en" lang="en">TIMER</span></a>
+          <a href="https://ewanqian.site/works/drop-flow.html"><span class="lang-zh" lang="zh-CN">滴流</span><span class="lang-en" lang="en">Drop Flow</span></a>
+        </div>
+        <p class="note"><span class="lang-zh" lang="zh-CN">《控时者》用发条声标记时间的伸缩。《滴流》从一滴水的声音出发，在环幕上展开。</span><span class="lang-en" lang="en">TIMER plays with time through the sound of clockwork. In Drop&nbsp;Flow, a single drip sets an image in motion across a circular screen.</span></p>
+      </section>
+    </div>
+    <details id="people">
+      <summary><span class="lang-zh" lang="zh-CN">创作者与合作伙伴</span><span class="lang-en" lang="en">Artists and collaborators</span></summary>
+      <dl>
+        <div><dt><span class="lang-zh" lang="zh-CN">钱誉文</span><span class="lang-en" lang="en">Ewan Qian</span></dt><dd><span class="lang-zh" lang="zh-CN">创意指导与实时视觉</span><span class="lang-en" lang="en">Creative direction and live visuals</span></dd></div>
+        <div><dt><span class="lang-zh" lang="zh-CN">沈轩</span><span class="lang-en" lang="en">Xuan Shen</span></dt><dd><span class="lang-zh" lang="zh-CN">艺术指导、策展与空间设计</span><span class="lang-en" lang="en">Art direction, curation and spatial design</span></dd></div>
+        <div><dt><span class="lang-zh" lang="zh-CN">周子凌</span><span class="lang-en" lang="en">Murphy Nile</span></dt><dd><span class="lang-zh" lang="zh-CN">跨媒体艺术与创意指导</span><span class="lang-en" lang="en">Transmedia art and creative direction</span></dd></div>
+        <div><dt><span class="lang-zh" lang="zh-CN">崔放</span><span class="lang-en" lang="en">Cui Fang</span></dt><dd><span class="lang-zh" lang="zh-CN">三维动态设计与生成艺术</span><span class="lang-en" lang="en">3D motion design and generative art</span></dd></div>
+        <div><dt><span class="lang-zh" lang="zh-CN">许思慧</span><span class="lang-en" lang="en">Sihui Xu</span></dt><dd><span class="lang-zh" lang="zh-CN">媒体艺术与交互设计</span><span class="lang-en" lang="en">Media art and interaction design</span></dd></div>
+        <div><dt><span class="lang-zh" lang="zh-CN">马逍遥</span><span class="lang-en" lang="en">Xiaoyao Ma</span></dt><dd><span class="lang-zh" lang="zh-CN">数字影像与沉浸式艺术</span><span class="lang-en" lang="en">Moving image and immersive art</span></dd></div>
+      </dl>
+    </details>
   </main>
-  <footer><span>VIRTURA © 2026</span><span><span class="lang-zh">感谢你的耐心。</span><span class="lang-en">Thank you for your patience.</span></span></footer>
+  <footer><span>VIRTURA © 2026</span><span class="lang-zh" lang="zh-CN">完整网站维护中</span><span class="lang-en" lang="en">Full website under maintenance</span></footer>
   <script>
     (() => {
       const root = document.documentElement;
@@ -48,17 +121,21 @@
         const lang = value === 'en' ? 'en' : 'zh';
         root.dataset.lang = lang;
         root.lang = lang === 'en' ? 'en' : 'zh-CN';
-        document.title = lang === 'en' ? 'Under maintenance — VIRTURA' : '网站维护中 — VIRTURA';
+        document.title = lang === 'en' ? 'VIRTURA Collective — Works and enquiries' : 'VIRTURA Collective — 作品与合作';
         document.querySelector('meta[name="description"]').content = lang === 'en'
-          ? 'The VIRTURA website is being updated. We will announce the reopening date separately.'
-          : 'VIRTURA 网站正在维护升级。重新开放时间将另行公布。';
+          ? 'VIRTURA is an art collective working across live audiovisual performance, spatial media and interactive installations. Selected works and enquiries.'
+          : 'VIRTURA 跨学科艺术团队，现场音画、空间影像与互动装置。作品与合作联系。';
         buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.language === lang)));
-        try { localStorage.setItem('virtura-language', lang); } catch (_) {}
       }
-      let stored = 'zh';
-      try { stored = localStorage.getItem('virtura-language') || 'zh'; } catch (_) {}
-      selectLanguage(stored);
-      buttons.forEach(button => button.addEventListener('click', () => selectLanguage(button.dataset.language)));
+      selectLanguage(root.dataset.lang);
+      buttons.forEach(button => button.addEventListener('click', () => {
+        const lang = button.dataset.language;
+        selectLanguage(lang);
+        try { localStorage.setItem('virtura-language', lang); } catch (_) {}
+        const url = new URL(location.href);
+        url.searchParams.set('lang', lang);
+        try { history.replaceState(null, '', url); } catch (_) {}
+      }));
     })();
   </script>
 </body>

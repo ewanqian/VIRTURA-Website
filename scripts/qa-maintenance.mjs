@@ -9,8 +9,8 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const output = path.join(root, 'maintenance');
 const allowed = ['_headers', '_redirects', 'index.html'].sort();
-const marker = 'data-maintenance="2026-11-18"';
-const message = '本轮更新预计持续约一个月，重新开放时间将另行公布。';
+const marker = 'data-maintenance="2026-12-28"';
+const message = '完整网站维护中';
 const report = (label) => console.log('PASS:', label);
 
 const entries = fs.readdirSync(output).sort();
@@ -22,15 +22,26 @@ report('Isolated output contains only index, redirects and headers; no top-level
 
 const page = fs.readFileSync(path.join(output, 'index.html'), 'utf8');
 assert(page.includes(marker) && page.includes(message), 'Maintenance copy and release marker must be present');
-assert(page.includes('Under maintenance.') && page.includes('data-language="en"'), 'English copy and language control must be present');
+assert(page.includes('Full website under maintenance') && page.includes('data-language="en"'), 'English copy and language control must be present');
 report('Index contains the correct bilingual maintenance copy');
 
-assert(!/<(?:a|form|iframe|audio|video|source)\b/i.test(page), 'Maintenance page must not expose navigation, forms or embedded services');
-for (const match of page.matchAll(/\b(?:src|href|action)\s*=\s*["']([^"']*)["']/gi)) {
-  assert(match[1].startsWith('data:'), `Only embedded resources are allowed: ${match[1]}`);
+const destinations = [
+  'mailto:qianewan@gmail.com?subject=' + encodeURIComponent('VIRTURA · 项目合作'),
+  'mailto:qianewan@gmail.com?subject=' + encodeURIComponent('VIRTURA · Project enquiry'),
+  'https://ewanqian.site/works/timer.html',
+  'https://ewanqian.site/works/drop-flow.html',
+].sort();
+function checkIsolatedPage(html) {
+  assert(!/<(?:form|iframe|audio|video|source|object|embed|link|base)\b/i.test(html), 'No forms or embedded services');
+  const links = Array.from(html.matchAll(/<a\s[^>]*?\bhref=["']([^"']+)["']/gi), match => match[1]);
+  assert.deepEqual(links.sort(), destinations, 'Only the two enquiry subjects and two credited works are permitted');
+  assert.equal((html.match(/<a\s/gi) || []).length, destinations.length, 'Unexpected anchor');
+  const resources = Array.from(html.matchAll(/\b(?:src|href|action|srcset)\s*=\s*["']([^"']*)["']/gi), match => match[1]);
+  assert.deepEqual(resources.filter(value => !value.startsWith('data:')).sort(), destinations, 'No external resources');
+  assert(!/@import|url\s*\(\s*["']?(?:https?:|\/\/)|\b(?:fetch|XMLHttpRequest|WebSocket|EventSource)\s*\(|sendBeacon\s*\(/i.test(html), 'No external CSS or network calls');
 }
-assert(!/@import|url\s*\(\s*["']?(?:https?:|\/\/)|\b(?:fetch|XMLHttpRequest|WebSocket|EventSource)\s*\(|sendBeacon\s*\(/i.test(page), 'Maintenance HTML must not load external CSS or call network services');
-report('Maintenance page has no navigation, forms, external resources or network calls');
+checkIsolatedPage(page);
+report('Only the named project enquiries and work links are present with no external dependencies');
 
 const logo = page.match(/src="data:image\/png;base64,([A-Za-z0-9+/=]+)"/);
 assert(logo, 'Maintenance page must embed the original PNG logo');
@@ -60,7 +71,7 @@ if (!origin) {
     assert(/\bno-store\b/i.test(response.headers.get('cache-control') || ''), `Expected no-store for ${route}`);
     const body = await response.text();
     assert(body.includes(marker) && body.includes(message), `Maintenance page missing at ${route}`);
-    assert(!/<(?:a|form|iframe)\b/i.test(body), `Old navigation or forms exposed at ${route}`);
+    checkIsolatedPage(body);
     report(`Live maintenance response: ${route}`);
   }
   const head = await fetch(new URL('/apps/store.html', base), { method: 'HEAD', cache: 'no-store', signal: AbortSignal.timeout(15000) });
